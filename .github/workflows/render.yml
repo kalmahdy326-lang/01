@@ -1,0 +1,36 @@
+name: Render pub-song animatic
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scenes/**"
+      - "tools/**"
+      - ".github/workflows/render.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out project
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install renderer dependency
+        run: python -m pip install --disable-pip-version-check pillow
+      - name: Render MP4 storyboard
+        run: python tools/render_animatic.py
+      - name: Upload MP4 artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: pub-song-animatic
+          path: output/oh-fuck-him-then-animatic.mp4
+          if-no-files-found: error
+          retention-days: 14
