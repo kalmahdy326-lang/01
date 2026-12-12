@@ -1,0 +1,15 @@
+{
+  "title": "OH, FUCK HIM THEN!",
+  "format": "spoken pub-conversation comedy-rock animatic",
+  "resolution": [1280, 720],
+  "fps": 12,
+  "scenes": [
+    {"id":"01-boiler","title":"THE BOILER","duration_seconds":7,"visual_beat":"One bloke judges another person's grief, then reveals he has spent weeks complaining about his own boiler.","left_pose":"talking","right_pose":"deadpan"},
+    {"id":"02-respect","title":"RESPECT","duration_seconds":7,"visual_beat":"The self-appointed authority on respect is standing on a pub chair and shouting for service.","left_pose":"lecturing","right_pose":"deadpan"},
+    {"id":"03-gossip","title":"GOSSIP","duration_seconds":7,"visual_beat":"He condemns people for gossiping while leaning in to share another piece of gossip.","left_pose":"whispering","right_pose":"staring"},
+    {"id":"04-twenty-dollars","title":"TWENTY DOLLARS","duration_seconds":7,"visual_beat":"He gives a speech about helping people, then refuses a small request for twenty dollars.","left_pose":"lecturing","right_pose":"asking"},
+    {"id":"05-self-awareness","title":"SELF-AWARENESS","duration_seconds":7,"visual_beat":"He praises self-awareness until somebody suggests he examine his own behaviour.","left_pose":"defensive","right_pose":"staring"},
+    {"id":"06-judgement","title":"NOT JUDGEMENTAL","duration_seconds":8,"visual_beat":"He insists he is not judgemental, then explains why he dislikes one particular bloke.","left_pose":"talking","right_pose":"deadpan"},
+    {"id":"07-outro","title":"THE TWENTY DOLLARS","duration_seconds":6,"visual_beat":"The hypocrite asks for twenty dollars himself and blames everyone else for letting him down.","left_pose":"asking","right_pose":"staring"}
+  ]
+}
